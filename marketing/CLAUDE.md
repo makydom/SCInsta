@@ -12,6 +12,8 @@ Tai privati marketingo žinių bazė. Ją sudaro 8 knygų santraukos ir vieno pu
    - matavimas, kanalai, renginių marketingas, reputacija: `social-media-bible-1/2/3.md`
    - automatizacija, žmogaus ir AI darbo pasidalijimas, reklamos platformos: `digital-marketing-ai-world.md`
 
+3. Ankstesni tyrimai: `tyrimai/` (pvz., `amazon-kdp-2026.md` apie knygų verslą per Amazon KDP).
+
 **Taisyklės:**
 - Knygose pateikti skaičiai yra autorių pačių duomenys ir nepatikrinti. Laikyk juos hipotezėmis.
 - Niekada nekurk netikrų klientų ar atsiliepimų, netikrų terminų ir sugalvotų „vertės“ sumų.

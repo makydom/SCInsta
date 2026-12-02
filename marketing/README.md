@@ -4,6 +4,7 @@
 
 - `MARKETINGO_GIDAS.md` – vieno puslapio esmė, pritaikyta konkretiems projektams
 - `CLAUDE.md` – instrukcijos Claude, kaip naudotis šia baze
-- `knygos/` – 8 knygų santraukos (Schwartz, Hormozi ×3, Safko ×3, Vallaeys)
+- `tyrimai/` - atlikti tyrimai (Amazon KDP knygų verslas)
+- `knygos/` - 8 knygų santraukos (Schwartz, Hormozi ×3, Safko ×3, Vallaeys)
 
 Kaip skaityti naujoje sesijoje: „perskaityk makydom/SCInsta šakos `claude/wonderful-shannon-trtt4y` aplanką `marketing/`“.
