@@ -188,3 +188,34 @@ Kriterijai: skausmas, pirkimo galia, lengva pasiekti, auga.
 5. Po 30 d.: jei parduodama ≥1 knyga per dieną, kurk 2–3 temą. Jei ne, keisk temą, ne formatą.
 
 **Kalėdos (2026-12-02):** spėti į šį sezoną nerealu nepakenkus kokybei. Taikyk į sausį („mažiau ekrano naujaisiais metais“) ir Valentino dieną.
+
+### Ink tracing: BSR momentinė nuotrauka (2026-12-02, iš paieškos variklio indekso, ne gyvi duomenys)
+
+Tiesiogiai Amazon peržiūrėti nepavyko (blokuoja automatizuotas užklausas). Duomenys paimti iš paieškos variklio indekso, todėl gali būti kelių savaičių senumo.
+
+| Knyga | BSR (Books) | Pastaba |
+|---|---|---|
+| [Magical Halloween (INK Trails Studio)](https://www.amazon.com/INK-Tracing-Book-Adults-Collections/dp/B0HDMRVGTK) | ~165 000 | sezoninė |
+| [Charming Vintage Scenes (Paper Print Club)](https://www.amazon.com/Ink-Tracing-Charming-Vintage-Relaxing/dp/B0H17T52NB) | ~170 000 | serija |
+| [Hidden corners of the city (RelaxInk)](https://www.amazon.com/ink-tracing-book-adults-illustrations/dp/b0f5mlck15) | ~198 000 | |
+| [Nature Escape (TKR Creations)](https://www.amazon.com/Ink-Tracing-Book-Adults-Creative/dp/B0GMFQQGSH) | ~300 000 | |
+| [Portraits in Lines (Paper Print Club)](https://www.amazon.com/Ink-Tracing-Portraits-Mindful-Relaxation/dp/B0GXZJMKMJ) | ~362 000 | |
+| [Cozy Spooky Halloween](https://www.amazon.com/INK-Tracing-Book-Adults-Collections/dp/B0HFKG3FWP) | ~618 000 | |
+| [World Landmarks](https://us.amazon.com/Ink-Tracing-Book-Adults-Destinations/dp/B0FW3V2MRQ) | ~1 850 000 | |
+| [Beautiful Angels (Sonia Polissou)](https://www.amazon.com/Ink-Tracing-Book-Adults-Beautiful/dp/B0CTYB2V3V) | ~1 950 000 | sena (2024) |
+| [Enchanted Worlds](https://www.amazon.com/Ink-Tracing-Book-Adults-Enchanted/dp/B0FHQ8118Y) | ~3 400 000 | |
+
+Kitos pastabos:
+- **Kategorijos #1 Pen & Ink Drawing kategorijoje yra [The Reverse Coloring Book (Kendra Norton, Workman)](https://www.amazon.com/Reverse-Coloring-Book%C2%AE-Colors-Lines/dp/1523515279).** Tai tradicinė leidykla ir originali koncepcija, kuri ir sukūrė trendą.
+- **„Printing House HK“ masiškai leidžia serijas** (Cottagecore, Japanese Art, Chinese Art, Trippy Psychedelic), visas su nuoseklia ISBN numeracija. Tai masinio leidimo ženklas. Pen & Ink kategorijoje jos užima ~#500–1 000 vietas.
+- **Spiralinis Haozleth produktas** (ne KDP) rodo „100+ bought in past month“. Tai įrodo, kad paklausa yra, bet tas formatas KDP neprieinamas.
+- **Tikėtinai veikia** sezoninės temos (Helovinas, ruduo), jaukūs motyvai („cozy“, „cottagecore“, „vintage“) ir prekės ženklo serijos (Inkalia, Flo Mir, Paper Print Club).
+
+**BSR į pardavimus (labai apytiksliai, pagal dažnai cituojamas skaičiuokles, popierinės knygos JAV):**
+- <10 000: dešimtys per dieną.
+- ~50 000: ~3–5 per dieną.
+- ~100–200 tūkst.: ~1 per dieną.
+- ~300–500 tūkst.: kelios per savaitę.
+- >1 mln.: kelios per mėnesį arba mažiau.
+
+**Išvada.** Paklausa yra, bet ji išsiskaido tarp daugybės pavadinimų. Geriausios rastos KDP knygos parduoda apie ~1 egz. per dieną, o tai yra ~3,70 $ per dieną, ~110 $ per mėnesį. Dauguma parduoda gerokai mažiau. **Kaip atskiras verslas tai silpna.** Prasminga tik kaip pigus testas su tikru išskirtinumu: kokybė, aiškus prekės ženklas, sezoniškumas ir video marketingas, plius kelių temų serija. Prieš sprendimą reikia gyvų duomenų (Keepa arba telefonu, žr. žemiau).
