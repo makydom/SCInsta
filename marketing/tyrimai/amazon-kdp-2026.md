@@ -153,3 +153,38 @@ Kriterijai: skausmas, pirkimo galia, lengva pasiekti, auga.
 - **Viena platforma:** Amazon gali pakeisti KU fondą, honorarus (kaip 2025 m. popierinėms knygoms) ar algoritmą. El. pašto sąrašas yra tavo draudimas.
 
 **Šaltinių patikimumas:** daug skaičių paimta iš autorių tinklaraščių ir įrankių pardavėjų. Kur įmanoma, cituotas KDP help puslapis. Pajamų apklausų imtys yra pačių pasirinktos (self-selected). Prieš svarbius sprendimus pasitikrink KDP Content Guidelines ir ALLi originalią ataskaitą.
+
+---
+
+## Priedas: ink tracing knygos (2026-12-02)
+
+**Kas tai.** Knygos suaugusiems, kuriose juodu rašikliu ar markeriu apvedamos išspausdintos linijos ir plotai (dar vadinamos „reverse coloring“). Parduodamos kaip streso mažinimas ir meditacija, kuriai nereikia talento. Teminių serijų jau daug: mandalos, šunys, laukiniai gyvūnai, fėjos, net knygos su „4 000+ raštų“ ([AbeBooks](https://www.abebooks.com/Ink-Tracing-Stress-Relief-Coloring-Book/32287001853/bd), [Barnes & Noble](https://www.barnesandnoble.com/w/ink-tracing-reverse-coloring-book-otter-loo-creations/1149481739), [books.by](https://books.by/puzzlesforacause/dogs-ink-tracing-for-adults)). Pardavimų duomenų viešai nėra, todėl paklausą reikia patikrinti per Amazon BSR arba Keepa.
+
+**Įvertinimas pagal žinių bazę:**
+- **Schwartz.** Spalvinimo knygų rinka persotinta (4–5 lygis). Ink tracing yra *naujas mechanizmas* toje pačioje rinkoje („nereikia mokėti piešti, tik sek linijas“), todėl kopėčios prasideda iš naujo, kaip filtrinių cigarečių pavyzdyje. **Bet langas trumpas.** Tai trendas (Schwartzo „force of change“), ir pavadinimų jau daug, todėl laikas svarbiausias.
+- **Starving Crowd.** Noras yra (stresas, mažiau ekrano), pirkimo galia yra, pasiekti lengva (Amazon paieška, dovanų sezonai), auga. Tinka.
+- **Ekonomika (tik popierinė knyga, apytiksliai, pasitikrink KDP skaičiuoklėje).** 8,5×11 colių nespalvota knyga iki ~108 psl. spausdinimas kainuoja ~2,30 $.
+  - Kaina 9,99 $: 60 % (5,99 $) minus 2,30 $, lieka **~3,70 $**.
+  - Kaina 8,99 $: 50 % (4,50 $) minus 2,30 $, lieka **~2,20 $**.
+  - **Kaina turi būti ≥9,99 $.**
+  - Reklama atsiperka prie ACoS ~35–37 %. Tai įmanoma, bet atsargos maža.
+- **Money Model.** Nėra serijos skaitymo iš eilės, todėl papildomus pardavimus duoda teminė serija (katės, šunys, kavinės), dovanų rinkiniai ir sezoniniai pasiūlymai: Valentino diena, Motinos diena, Kalėdos. Tai tikra skubos priežastis. Papildomai galima parduoti PDF spausdinimui per Etsy ar savo parduotuvę: nėra spausdinimo kaštų, didesnė marža ir surenki el. pašto sąrašą.
+
+**Tavo pranašumas:**
+1. **Gamyba:** AI piešinius su linijų valymu gali paruošti greitai. Tavo dizaino įgūdžiai lemia kokybę, kurios dauguma šlamšto neturi.
+2. **Marketingas:** „oddly satisfying“ video, kur tikru rašikliu apvedama tikra išspausdinta knyga, yra vienas natūraliausių Reels ir TikTok formatų. Tikri kadrai, ne AI, kelia pasitikėjimą (Safko: „people connect with people“).
+
+**Rizikos:**
+- **Spausdinimo kokybė.** Dideli pilki ar tamsūs plotai KDP nespalvotame spaude gali būti netolygūs, o gelinis rašiklis gali persišviesti į kitą pusę. Būtinai užsisakyk bandomąjį egzempliorių ir patikrink rašikliu. Piešinius dėk tik vienoje lapo pusėje.
+- **AI paveikslėlius privaloma deklaruoti.** Nevalytos AI linijos atspausdintos atrodo blogai ir uždirba 1★ atsiliepimų.
+- **Neliesk svetimų personažų ir prekės ženklų.**
+- **Persotinimas didėja kas mėnesį,** todėl būtina aiški tema ir kokybė, ne kiekis.
+
+**Greitas testas (~30 d.):**
+1. 1 val.: top 20 ink tracing knygų BSR. Jei kelios turi BSR <50 000, jos parduoda kasdien, vadinasi, paklausa yra.
+2. 1 savaitė: 1 knyga, viena tema, 30–50 piešinių, viena lapo pusė, kaina 9,99 $. Užsakyk bandomąjį egzempliorių.
+3. Kol laukiama: 5–10 satisfying video su tikru rašikliu ant bandomojo egzemplioriaus.
+4. Paleidimas be reklamos. Reklamą (5 $ per dieną) junk tik turint ≥5 atsiliepimus.
+5. Po 30 d.: jei parduodama ≥1 knyga per dieną, kurk 2–3 temą. Jei ne, keisk temą, ne formatą.
+
+**Kalėdos (2026-12-02):** spėti į šį sezoną nerealu nepakenkus kokybei. Taikyk į sausį („mažiau ekrano naujaisiais metais“) ir Valentino dieną.
